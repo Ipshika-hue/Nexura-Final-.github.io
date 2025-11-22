@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexura | Elevate Your Brand with Innovation</title>
+  <!-- Preload main stylesheet for performance -->
+  <link rel="preload" href="style.css" as="style" />
+  <!-- Load stylesheet asynchronously for faster rendering -->
+  <link rel="stylesheet" href="style.css" media="all" />
+  <!-- Accessibility: High contrast & improved readability -->
+  <meta name="color-scheme" content="dark light">
+</head>
+<body>
+<!-- Skip link for accessibility -->
+<header role="banner">
+  <div class="logo" aria-label="Nexura Logo">NEXURA</div>
+  <!-- ===== SPA Navigation with routing ===== -->
+  <nav role="navigation" aria-label="Main Navigation">
+    <ul>
+      <li><a href="#/" data-route="/">Home</a></li>
+      <li><a href="#/about" data-route="about">About</a></li>
+      <li><a href="#/services" data-route="services">Services</a></li>
+      <li><a href="#/contact" data-route="contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main-content">
+  <!-- HERO SECTION -->
+  <section class="hero container" aria-labelledby="hero-heading">
+    <div class="hero-text">
+      <h1 id="hero-heading">Transform Your Business</h1>
+      <p>We create innovative digital solutions for your company.</p>
+      <button class="btn-primary" aria-label="Get Started">Get Started</button>
+    </div>
+  </section>
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services" aria-labelledby="services-heading">
+    <h2 id="services-heading">Our Services</h2>
+    <div class="service-boxes">
+      <article class="service-card" role="article">
+        <span class="title">Design</span>
+        <span class="description">Beautiful and intuitive user experiences.</span>
+      </article>
+      <article class="service-card" role="article">
+        <span class="title">Development</span>
+        <span class="description">High-quality, scalable solutions.</span>
+      </article>
+      <article class="service-card" role="article">
+        <span class="title">Marketing</span>
+        <span class="description">Reliable and fast customer support.</span>
+      </article>
+      <article class="service-card" role="article">
+        <span class="title">Support</span>
+        <span class="description">Advanced protection for your business.</span>
+      </article>
+    </div>
+  </section>
+  <!-- CONTACT / CTA SECTION -->
+  <section id="contact" class="cta" aria-labelledby="contact-heading">
+    <div class="contact">
+      <h3 id="contact-heading">Ready to transform your business?</h3>
+
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfdv3jMF4a5lVE_8y8N0hrNCnZGNUeLawHncWiYchQQwai8lg/viewform?usp=header"
+         target="_blank" rel="noopener"
+         aria-label="Open Contact Form">
+
+        <button class="btn-secondary">Contact Us</button>
+      </a>
+    </div>
+  </section>
+<!-- SPA MAIN CONTENT AREA (dynamic content)   -->
+<main id="app" aria-live="polite">
+  <!-- Content will be injected by JavaScript -->
+  <h1 class="loading">Loading...</h1>
+</main>
+<footer role="contentinfo">
+  <p>© 2025 TechNova</p>
+</footer>
+<!-- Performance: Load JS after HTML parsing -->
+<script src="app.js" defer></script>
+</body>
